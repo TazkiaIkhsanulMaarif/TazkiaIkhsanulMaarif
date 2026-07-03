@@ -1,6 +1,6 @@
 # 📊 Hi there 👋, I'm Arip!
 
-I'm an aspiring Data Analyst & Business Intelligence Analyst with a background in Informatics Engineering and software development.
+I'm an Data Analyst & Business Intelligence Analyst with a background in Informatics Engineering and software development.
 
 I am passionate about transforming data into meaningful business insights through data analysis, visualization, and reporting. My experience in programming, debugging, and problem-solving has strengthened my analytical mindset, attention to detail, and ability to translate data into actionable recommendations.
 
