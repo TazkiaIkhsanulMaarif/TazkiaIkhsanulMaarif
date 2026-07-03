@@ -43,10 +43,8 @@ Currently, I am developing expertise in SQL, Python, Excel, Power BI, Tableau, a
 ## 📂 Featured Projects
 
 * 📊 [Cyclistic Membership Conversion Analysis](https://github.com/TazkiaIkhsanulMaarif/cyclistic-membership-conversion-analysis) (Python, Power BI, & BigQuery)
-* 🛒 Customer Segmentation Analysis (Python & SQL)
-* 📈 Business KPI Reporting Dashboard
-* 🧹 Data Cleaning & Exploratory Data Analysis Projects
-* 📉 Market & Trend Analysis Case Studies
+* 📊 [Bellabeat Case Study](https://github.com/TazkiaIkhsanulMaarif/bellabeat-leaf-wellness-analysis/tree/main) (Python, Power BI, & BigQuery)
+
 
 ---
 
