@@ -44,7 +44,7 @@ Currently, I am developing expertise in SQL, Python, Excel, Power BI, Tableau, a
 
 * [Cyclistic Membership Conversion Analysis](https://github.com/TazkiaIkhsanulMaarif/cyclistic-membership-conversion-analysis) (Python, Power BI, & BigQuery)
 * [Bellabeat Case Study](https://github.com/TazkiaIkhsanulMaarif/bellabeat-leaf-wellness-analysis/tree/main) (Excel, Tableau)
-* [Retail Data Warehouse & Sales Forecasting](https://github.com/TazkiaIkhsanulMaarif/bellabeat-leaf-wellness-analysis/tree/main) (Excel, Tableau)
+* [Retail Data Warehouse & Sales Forecasting](https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store) (Python, Tableau, Snowflake, Apache Airflow)
 
 
 ---
