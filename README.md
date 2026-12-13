@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mohtazkiaikshanulmaarif/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:tazkiaikhsanul@gmail.com"><img src="https://img.shields.io/badge/Email-tazkiaikhsanul%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://tazkiaikhsanulmaarif.github.io/WebPortfolio/"><img src="https://img.shields.io/badge/Portfolio-View_Projects-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://tazkiaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View_Projects-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.kaggle.com/tazkiaikshanul"><img src="https://img.shields.io/badge/Kaggle-Notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
 </p>
 
