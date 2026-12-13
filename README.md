@@ -21,8 +21,8 @@
 | Role track | What I bring | Proof (click) |
 |---|---|---|
 | **Data Analyst** | SQL (BigQuery), Python (Pandas), cleaning millions of rows, statistical & behavioral analysis | [Cyclistic — 5.6M trips](https://github.com/TazkiaIkhsanulMaarif/cyclistic-membership-conversion-analysis) · [Bellabeat](https://github.com/TazkiaIkhsanulMaarif/bellabeat-leaf-wellness-analysis) |
-| **BI & Reporting Analyst** | KPI design, star schema, Power BI (DAX, Power Query), Tableau, Excel dashboards, executive summaries | [Retail DWH & Forecasting](https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store) · [FMCG 1.1M transactions](https://tazkiaikhsanulmaarif.github.io/WebPortfolio/) |
-| **Risk & Credit Analyst** | Credit-risk & fraud scoring (ROC-AUC, KS), banking KPIs (DPK, credit, MSME lending), macro/inflation analysis | [NusaOps — banking simulation](https://nusaops.vercel.app/) · [Macro & Inflation](https://tazkiaikhsanulmaarif.github.io/WebPortfolio/) |
+| **BI & Reporting Analyst** | KPI design, star schema, Power BI (DAX, Power Query), Tableau, Excel dashboards, executive summaries | [Retail DWH & Forecasting](https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store) · [FMCG 1.1M transactions](https://tazkiaportfolio.vercel.app/) |
+| **Risk & Credit Analyst** | Credit-risk & fraud scoring (ROC-AUC, KS), banking KPIs (DPK, credit, MSME lending), macro/inflation analysis | [NusaOps — banking simulation](https://nusaops.vercel.app/) · [Macro & Inflation](https://tazkiaportfolio.vercel.app/) |
 | **Business & Systems Analyst** | Requirements → data model → working system; ERD, CRUD apps, decision-support (MCDM) logic | [Warehouse Management System](https://github.com/TazkiaIkhsanulMaarif/Website-Warehouse-Management-System) · [Employee Selection DSS](https://github.com/TazkiaIkhsanulMaarif/Website-Penentuan-Pegawai-Terbaik-DSS-) |
 | **IT Support & Helpdesk** | Google IT Support certified, troubleshooting & debugging mindset, Laboratory Assistant at UIN Maulana Malik Ibrahim Malang | [Certifications](#-certifications) |
 
