@@ -20,8 +20,8 @@
 
 | Role track | What I bring | Proof (click) |
 |---|---|---|
-| **Data Analyst** | SQL (BigQuery), Python (Pandas), cleaning millions of rows, statistical & behavioral analysis | [Cyclistic — 5.6M trips](https://github.com/TazkiaIkhsanulMaarif/cyclistic-membership-conversion-analysis) · [Bellabeat](https://github.com/TazkiaIkhsanulMaarif/bellabeat-leaf-wellness-analysis) |
-| **BI & Reporting Analyst** | KPI design, star schema, Power BI (DAX, Power Query), Tableau, Excel dashboards, executive summaries | [Retail DWH & Forecasting](https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store) · [FMCG 1.1M transactions](https://tazkiaportfolio.vercel.app/) |
+| **Data Analyst** | SQL (BigQuery), Python (Pandas), cleaning millions of rows, forecasting, statistical & behavioral analysis | [Paketku — courier peak season](https://github.com/TazkiaIkhsanulMaarif/Paketku) · [Cyclistic — 5.6M trips](https://github.com/TazkiaIkhsanulMaarif/cyclistic-membership-conversion-analysis) · [Bellabeat](https://github.com/TazkiaIkhsanulMaarif/bellabeat-leaf-wellness-analysis) |
+| **BI & Reporting Analyst** | KPI design, star schema, Power BI (DAX, Power Query), Tableau, Excel dashboards, executive summaries | [Paketku — Power BI](https://paketku-delta.vercel.app/powerbi) · [Retail DWH & Forecasting](https://github.com/TazkiaIkhsanulMaarif/Retail-Sales-Forecasting-Rossman-Store) · [FMCG 1.1M transactions](https://tazkiaportfolio.vercel.app/) |
 | **Risk & Credit Analyst** | Credit-risk & fraud scoring (ROC-AUC, KS), banking KPIs (DPK, credit, MSME lending), macro/inflation analysis | [NusaOps — banking simulation](https://nusaops.vercel.app/) · [Macro & Inflation](https://tazkiaportfolio.vercel.app/) |
 | **Business & Systems Analyst** | Requirements → data model → working system; ERD, CRUD apps, decision-support (MCDM) logic | [Warehouse Management System](https://github.com/TazkiaIkhsanulMaarif/Website-Warehouse-Management-System) · [Employee Selection DSS](https://github.com/TazkiaIkhsanulMaarif/Website-Penentuan-Pegawai-Terbaik-DSS-) |
 | **IT Support & Helpdesk** | Google IT Support certified, troubleshooting & debugging mindset, Laboratory Assistant at UIN Maulana Malik Ibrahim Malang | [Certifications](#-certifications) |
@@ -29,6 +29,17 @@
 ---
 
 ## ⭐ Featured projects
+
+### 📦 [Paketku di Mana? — Courier Peak-Season Analytics](https://paketku-delta.vercel.app/) · *Forecasting · Operations · CX*
+> When does the next parcel peak hit, how much capacity is enough, and which service stage should five Indonesian couriers fix first?
+
+<a href="https://paketku-delta.vercel.app/"><img src="https://raw.githubusercontent.com/TazkiaIkhsanulMaarif/Paketku/main/web/src/app/opengraph-image.png" alt="3D dashboard of a courier network: sorting warehouse, pickup counter, truck hub and recipients' homes" width="640" /></a>
+
+- **Demand forecast** 5–8 weeks ahead: WAPE **7.5%** on 2026 test data vs **27.0%** for seasonal naive
+- **Capacity buffer** of +5% cuts simulated cost by **40%** vs naive (assuming a shortage costs 5× idle capacity)
+- **Customer complaints:** last mile has the largest share (**35%**), but the gap to app/CS (27%) is not statistically significant
+- Self-built dataset: 32,909 Google Play reviews, weekly Google Trends, BPS air cargo, company filings; 2 of 4 pre-registered hypotheses held, all 4 are reported
+- `Python` `statsmodels` `scikit-learn` `Power BI` `DAX` `Next.js` · [Live dashboard](https://paketku-delta.vercel.app/) · [Power BI version](https://paketku-delta.vercel.app/powerbi) · [One-page report (PDF, Indonesian)](https://paketku-delta.vercel.app/laporan_1_halaman.pdf) · [Code](https://github.com/TazkiaIkhsanulMaarif/Paketku)
 
 ### 🏦 [NusaOps — Banking Operations Simulation](https://nusaops.vercel.app/) · *Risk · Credit · BI*
 > 54 national banking KPIs + 4 ML models turned into an interactive operations simulation.
@@ -111,6 +122,6 @@
 
 - **Business question first** — every project starts with a stakeholder question and ends with a recommendation, not just a chart.
 - **Clean, documented, reproducible** — SQL split into numbered steps, README per project, assumptions stated.
-- **Honest about limits** — I call out what the data *cannot* prove (e.g. no customer-level conversion data in Cyclistic).
+- **Honest about limits** — I call out what the data *cannot* prove (e.g. no customer-level conversion data in Cyclistic; search interest is not parcel volume in Paketku).
 
 <p align="center"><i>"Turning data into insights, and insights into decisions."</i></p>
